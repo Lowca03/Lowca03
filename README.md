@@ -1,4 +1,4 @@
-![Wojciech Sieńko, AI & ML Engineer in energy](assets/banner.png)
+![Wojciech Sieńko, AI & ML Engineer in energy](assets/banner-dark.png)
 
 AI & ML Engineer working in energy. I take data and AI products from raw sources to running software.
 
