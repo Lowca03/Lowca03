@@ -8,7 +8,7 @@ AI & ML Engineer working in energy. I take data and AI products from raw sources
 
 ### CrocoSign: Polish Sign Language to text
 
-Engineering thesis with [Rostyslav Kovalenko](https://www.linkedin.com/in/rost-koff/). We built an open dataset of 29,928 video-sentence pairs from 151 Deaf signers and trained three model architectures on it. The best single model reaches 8.6 BLEU-4 on signers seen in training and 6.1 on new ones. [Website](https://crocosign.pl) · [Dataset and models](https://huggingface.co/CrocoSign)
+Engineering thesis with [Rostyslav Kovalenko](https://www.linkedin.com/in/rost-koff/). We built an open dataset of 29,928 video-sentence pairs from 151 Deaf signers and trained three model architectures on it. Our best single models reach 8.6 BLEU-4 on signers seen in training and 6.1 on new ones. [Website](https://crocosign.pl) · [Dataset and models](https://huggingface.co/CrocoSign)
 
 | Repository | What it shows |
 |---|---|
